@@ -21,18 +21,18 @@
 #
 
 # Galaxy S23 config
-CODENAME="dm1q"
-PLATFORM="sd_8550"
+CODENAME="a22x"
+PLATFORM="mt_6769t"
 
 # Stock firmware details for download
-STOCK_MODEL="SM-S911B"
+STOCK_MODEL="SM-A225F"
 STOCK_CSC="EUX"
-STOCK_IMEI="352404911234563"
+STOCK_IMEI="355221176850157"
 
 # Source firmware details for download
-MODEL="SM-S911B"
-CSC="EUX"
-IMEI="352404911234563"
+MODEL="SM-S908E"
+CSC="INS"
+IMEI="350272251234564"
 
 # Extra firmware (Optional) details for download
 EXTRA_MODEL=""
